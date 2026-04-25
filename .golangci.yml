@@ -1,0 +1,8 @@
+---
+# Run only staticcheck for now.
+linters:
+  enable:
+  - staticcheck
+  - promlinter
+  - gosimple
+  disable-all: true
